@@ -1,0 +1,1 @@
+INSERT INTO tasks (title, completed, task_date) VALUES ('Review the new full stack app', FALSE, CURRENT_DATE);
